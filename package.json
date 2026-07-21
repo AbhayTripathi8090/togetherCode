@@ -10,9 +10,9 @@
     "frontend:dev": "npm --prefix frontend run dev",
     "frontend:build": "npm --prefix frontend run build",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "npm run backend:start",
-    "dev": "npm run backend:dev",
-    "build": "npm run frontend:build"
+    "start": "node init && npm run backend:start",
+    "dev": "node init && npm run backend:dev",
+    "build": "node init && npm run frontend:build"
   },
   "keywords": [],
   "author": "",
